@@ -4,7 +4,7 @@
 
 ## مراحل نصب
 
-1. [مخزن پنل را Fork کنید](https://github.com/TodaysignVPN-Main/todaysign-Panel/fork).
+1. [مخزن پنل را Fork کنید](https://github.com/illay0569/Todaysign-Panel/fork).
 2. در [Railway](https://railway.com/new)، **New Project → Deploy from GitHub repo** را انتخاب کنید، حساب GitHub را متصل کنید و مخزن Fork خودتان را انتخاب کنید. اگر مخزن دیده نمی‌شود، دسترسی Railway به همان مخزن را در تنظیمات GitHub بدهید.
 3. روی سرویس یک **Volume** با مسیر **`/data`** اضافه کنید و منتظر تکمیل استقرار بمانید. این کار را پیش از ساخت رمز و کاربران انجام دهید تا اطلاعات از ابتدا روی حافظهٔ ماندگار ذخیره شوند. پنل مسیر Volume را خودکار تشخیص می‌دهد؛ متغیر اضافی لازم نیست.
 4. در **Settings → Networking → Public Networking**، **Generate Domain** را بزنید. پورت مقصد را برابر پورت اجرای سرویس بگذارید؛ مقدار پیش‌فرض این بسته **8080** است. اگر Railway مقدار دیگری برای `PORT` تعیین کرده، از همان مقدار استفاده کنید.
