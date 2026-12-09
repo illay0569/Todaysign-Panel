@@ -1,0 +1,23 @@
+{
+  "name": "todaysign-panel",
+  "version": "1.12.1",
+  "description": "Todaysign Panel - multi-protocol proxy and web panel | https://t.me/TodaysignVPN",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build:assets": "node scripts/sync-assets.cjs",
+    "test:configs": "node scripts/test-config-studio.cjs",
+    "test:updates": "node scripts/test-panel-updates.cjs"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "express": "^4.21.0",
+    "ws": "^8.22.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Todaysign Panel",
+  "license": "MIT",
+  "homepage": "https://t.me/TodaysignVPN"
+}
