@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/hero.png">
-  <img src="docs/media/hero.gif" alt="Todaysign Panel — مدیریت کاربران، اتصال‌های چندپروتکلی و اشتراک هوشمند" width="100%">
-</picture>
-
 <h3>اتصال ساده؛ مدیریت دقیق.</h3>
 
 <p>یک پنل فارسی برای ساخت کاربر، مدیریت حجم و اعتبار و تحویل اشتراک سازگار با اپ‌های مختلف.</p>
