@@ -20,9 +20,9 @@
 </p>
 
 
-<p><a href="https://todaysignvpn-main.github.io/todaysign-Panel/"><img src="docs/media/open-guide.svg" alt="ورود به سایت Todaysign Panel؛ معرفی، آموزش، ویدئو و راهنمای کامل" width="420"></a></p>
-<p><a href="https://todaysignvpn-main.github.io/todaysign-Panel/"><strong>معرفی کامل، آموزش نصب، ویدئو و راهنما ←</strong></a></p>
-<p dir="rtl">پیشنهاد اصلی: <a href="https://botkeep.cloud/"><strong>Botkeep Cloud</strong></a>؛ معرفی همهٔ گزینه‌ها در <a href="https://todaysignvpn-main.github.io/todaysign-Panel/#hosting">بخش سرورها</a>. برای اجرای پنل، سرویس <bdi>Node.js</bdi> را انتخاب کنید.</p>
+<p><a href="https://illay0569.github.io/Todaysign-Panel/"><img src="docs/media/open-guide.svg" alt="ورود به سایت Todaysign Panel؛ معرفی، آموزش، ویدئو و راهنمای کامل" width="420"></a></p>
+<p><a href="https://illay0569.github.io/Todaysign-Panel/"><strong>معرفی کامل، آموزش نصب، ویدئو و راهنما ←</strong></a></p>
+<p dir="rtl">پیشنهاد اصلی: <a href="https://botkeep.cloud/"><strong>Botkeep Cloud</strong></a>؛ معرفی همهٔ گزینه‌ها در <a href="https://illay0569.github.io/Todaysign-Panel/#hosting">بخش سرورها</a>. برای اجرای پنل، سرویس <bdi>Node.js</bdi> را انتخاب کنید.</p>
 <p dir="rtl">روی <strong>Railway</strong> هم با Fork و اتصال GitHub اجرا کنید؛ <a href="RAILWAY.md"><strong>مراحل نصب و حفظ اطلاعات ←</strong></a></p>
 </div>
 
